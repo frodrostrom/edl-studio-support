@@ -1,0 +1,15 @@
+name: Privacy question
+description: Ask about local files, diagnostics, or data removal.
+title: "[Privacy] "
+labels:
+  - privacy
+body:
+  - type: markdown
+    attributes:
+      value: This tracker is public. Do not include personal information, firmware, credentials, or device logs.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy question
+    url: https://github.com/frodrostrom/edl-studio-support/issues/new?template=privacy.yml
+    about: Ask about the local data and privacy behavior of the app.

@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible problem in EDL Studio for QFIL.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Do not upload proprietary firmware, credentials, device dumps, or personal information.
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and USB mode
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Package format
+      placeholder: QFIL flat build, installer ZIP, flashmap.json, or contents.xml
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result and non-confidential session log
+    validations:
+      required: true
